@@ -1,0 +1,6 @@
+{
+  "name": "ASR Antrenman Hesaplayıcısı",
+  "description": "Bronco testinden ve 10 m ara mesafe süresinden bireyselleştirilmiş ASR interval antrenman reçetesi hesaplayıcısı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
